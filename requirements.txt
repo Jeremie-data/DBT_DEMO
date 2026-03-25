@@ -1,0 +1,9 @@
+setuptools>=68.0.0
+dbt-core==1.7.0
+dbt-mysql==1.7.0
+pandas>=2.0.0,<3.0.0
+pymysql>=1.0.0
+sqlalchemy>=2.0.0
+sqlalchemy_utils>=0.41.0
+cryptography>=3.4,<42.0.0
+cffi>=1.9,<2.0.0
